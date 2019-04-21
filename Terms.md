@@ -1,4 +1,4 @@
-# ...   Passing arguments to ... parameters
+# ... term : Passing arguments to ... parameters
 * If f is variadic with a final parameter p of type ...T, then within f the type of p is equivalent to type []T. If f is invoked with no actual arguments for p, the value passed to p is nil. Otherwise, the value passed is a new slice of type []T with a new underlying array whose successive elements are the actual arguments, which all must be assignable to T. The length and capacity of the slice is therefore the number of arguments bound to p and may differ for each call site.
 * Given the function and calls
 * Example
