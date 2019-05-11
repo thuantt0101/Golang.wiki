@@ -12,6 +12,9 @@ type Page struct {
 	Body  []byte
 }
 
+//Tạo một function có tên là save, là thuộc tính của con trỏ Page,
+//không có parameters và giá trị trả về có type là error.
+//parameter thứ 3 của function WriteFile là một số nguyên 0600. Đây cũng là permissions khi tạo file.
 func (p *Page) save() error {
 	filename := p.Title + ".txt"
 	return ioutil.WriteFile(filename, p.Body, 0600)
