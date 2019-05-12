@@ -4,4 +4,6 @@ Welcome to the Golang wiki!
 # Tool
 * VS CODE
 * Extension : Go Snippet
-
+# Table Of Content
+## Package rand
+* https://golang.org/pkg/math/rand/
